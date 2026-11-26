@@ -572,10 +572,16 @@
     }
 
     .newsletter-modal-content {
-      position: relative;
-      z-index: 2;
-      width: min(560px, 100%);
-    }
+  position: relative;
+  z-index: 2;
+  width: min(560px, 100%);
+  background: #f3f0e8;
+  padding: 2rem;
+  border-radius: 6px;
+  box-sizing: border-box;
+  text-align: center;
+  color: #4c5044;
+}
 
     .newsletter-close {
       position: absolute;
@@ -1229,6 +1235,12 @@
         ×
       </button>
 
+<h2 class="newsletter-heading" data-lang="nl" id="newsletter-title-nl">Af en toe een brief van mij</h2>
+<h2 class="newsletter-heading" data-lang="en" id="newsletter-title-en">A letter from me, now and then</h2>
+
+<p class="newsletter-description" data-lang="nl">Over muziek, nieuwe projecten en momenten om samen te komen. Rechtstreeks in je mailbox.</p>
+<p class="newsletter-description" data-lang="en">About music, new projects and moments to come together. Straight to your inbox.</p>
+      
       <div class="ml-embedded" data-form="e3vClg"></div>
 
     </div>
@@ -1286,6 +1298,18 @@
 
     }
 
+    // Toon de nieuwsbrief automatisch na 5 seconden.
+window.addEventListener("load", function () {
+  window.setTimeout(function () {
+    const dismissedUntil = Number(
+      localStorage.getItem("newsletterDismissedUntil") || 0
+    );
+
+    if (Date.now() < dismissedUntil) return;
+
+    openNewsletter();
+  }, 5000);
+});
 
     function closeNewsletter() {
 
@@ -1295,7 +1319,7 @@
       modal.setAttribute("aria-hidden", "true");
 
       document.body.classList.remove("newsletter-open");
-
+localStorage.setItem("newsletterDismissedUntil", String(Date.now() + 30 * 24 * 60 * 60 * 1000));
     }
 
 
