@@ -254,6 +254,40 @@
         "nl": "https://www.climategrief.be/",
         "en": "https://www.climategrief.be/"
       }
+    },
+    {
+      "dates": [
+        "2027-04-13",
+        "2027-04-20",
+        "2027-04-27",
+        "2027-05-11",
+        "2027-05-18"
+      ],
+      "photographer": "Stefan Lambrechts",
+      "price": {
+        "nl": "Basistarief € 123 - Reductietarief € 98 - Warm tarief € 135",
+        "en": "Standard rate €123 – Reduced rate €98 – Solidarity rate €135"
+      },
+      "time": "19:00 - 21:00",
+      "published": true,
+      "location": {
+        "name": "Matterhorn vzw",
+        "address": "Albrecht Rodenbachstraat 21 2140 Borgerhout"
+      },
+      "title": {
+        "nl": "Samen zingen: circle songs en meer",
+        "en": "Singing together: circle songs and more"
+      },
+      "linkLabel": {
+        "nl": "Info en inschrijven",
+        "en": "Info and registration"
+      },
+      "link": "https://wisper.be/nl/cursussen/samen-zingen-circle-songs-en-meer#prices",
+      "image": "/images/events/dsc01350_zwart.jpeg",
+      "description": {
+        "nl": "Circle songs is het ontdekken van een wereld van klank, creativiteit en saamhorigheid. Het is meer dan alleen zingen. Het is een dynamisch proces van samen zingen, improvisatie, beweging en creatie. Je hebt geen partituren of ervaring nodig, enkel je stem. Alles gebeurt a capella, zonder instrumenten, in het moment zelf.\n\nWe beginnen met een speelse oefening voor lichaam en stem: ritme, klank, beweging en verzonnen taal. Daarna duiken we samen in de klankenwereld van improvisatie en circle songs.\n\nBij circle songs staan de deelnemers in een kring, met de facilitator in het midden. Samen bouwen we een meerstemmig geheel op. Alles ontstaat in het moment, met veel ruimte voor improvisatie en experiment. Tegelijkertijd blijft het veilig en toegankelijk, omdat je altijd kan terugvallen op het oorspronkelijke motief.\n\nOf je nu een beginner bent, die intuïtief wil zingen en de magie van samenzang wil ontdekken, of al een meer ervaren zanger: iedereen vindt hier ruimte om te verdiepen, te spelen en complexere harmonieën te verkennen. Elke stem draagt bij. Samen vormen we het geheel.",
+        "en": "Circle songs is about discovering a world of sound, creativity and togetherness. It is more than just singing. It is a dynamic process of singing together, improvisation, movement and creation. You need no sheet music or experience, only your voice. Everything happens a cappella, without instruments, in the moment itself.\n\nWe begin with a playful exercise for body and voice: rhythm, sound, movement and invented language. Then we dive together into the sound world of improvisation and circle songs.\n\nIn circle songs, the participants stand in a circle, with the facilitator in the middle. Together we build a polyphonic whole. Everything arises in the moment, with plenty of room for improvisation and experiment. At the same time it remains safe and accessible, because you can always fall back on the original motif.\n\nWhether you are a beginner who wants to sing intuitively and discover the magic of singing together, or an already more experienced singer: everyone finds room here to deepen, to play and to explore more complex harmonies. Every voice contributes. Together we form the whole."
+      }
     }
   ]
 }
