@@ -227,6 +227,33 @@
       },
       "image": "/images/events/shared-voices.jpeg",
       "photographer": "Ignace De Ridder"
+    },
+    {
+      "published": true,
+      "title": {
+        "nl": "Dag van Nationale Klimaatrouw",
+        "en": "Day of National Climate Grief"
+      },
+      "dates": [
+        "2027-02-21"
+      ],
+      "location": {
+        "name": "P.A.R.T.S. - Performing Arts Research and Training Studios vzw",
+        "address": "Van Volxemlaan 164, 1190 Brussel"
+      },
+      "description": {
+        "nl": "Omdat we de 3000 en meer hittedoden niet willen vergeten,\nomdat we willen stilstaan bij alle planten en dieren die onzichtbaar stierven,\nomdat we de verschroeide venen en bossen willen herdenken,\nomdat we iedereen die zich uit de naad werkte om anderen te beschermen willen eren,\nomdat we onze liefde voor al wat leeft willen delen,\nkomen we samen om in schoonheid het doodzwijgen te doorbreken.\n\nSchrijvers, muzikanten, kunstenaars, verplegers, dokters, leraren, academici, bezorgde burgers die collectief een plaats willen geven aan het verdriet, de ontreddering, de rouw die ze voelen bij de opeenvolgende hittegolven deze zomer, bij de mensen, dieren, planten, schimmels die stierven, bij de klimaatontwrichting, de ineenstorting van de biodiversiteit, bij het pijnlijke wegkijken van beleidsmakers, het destructieve handelen van de fossiele industrie. ",
+        "en": "Because we do not want to forget the 3,000 and more heat deaths, because we want to pause for all the plants and animals that died unseen, because we want to commemorate the scorched veins and forests, because we want to honour everyone who worked themselves to the bone to protect others, because we want to share our love for all that lives, we come together to break the silence in beauty.\n\nWriters, musicians, artists, nurses, doctors, teachers, academics, concerned citizens who collectively want to give a place to the grief, the bewilderment, the mourning they feel at the successive heatwaves this summer, at the people, animals, plants and fungi that died, at climate disruption, at the collapse of biodiversity, at the painful looking away of policymakers, at the destructive actions of the fossil fuel industry."
+      },
+      "extra": {
+        "nl": "Uur nog te bepalen.",
+        "en": "Time to be determined."
+      },
+      "image": "/images/events/logodagnationaleklimaatrouw.webp",
+      "linkLabel": {
+        "nl": "https://www.climategrief.be/",
+        "en": "https://www.climategrief.be/"
+      }
     }
   ]
 }
